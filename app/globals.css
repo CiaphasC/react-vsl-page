@@ -1,0 +1,119 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  :root {
+    /* Premium Luxury Theme - Navy, Gold, Cream */
+    --background: 30 8% 98%;
+    --foreground: 210 50% 8%;
+    --card: 0 0% 100%;
+    --card-foreground: 210 50% 8%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 50% 8%;
+    --primary: 210 50% 8%;
+    --primary-foreground: 48 100% 62%;
+    --secondary: 48 100% 62%;
+    --secondary-foreground: 210 50% 8%;
+    --muted: 0 0% 88%;
+    --muted-foreground: 210 20% 35%;
+    --accent: 48 100% 62%;
+    --accent-foreground: 210 50% 8%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 210 30% 92%;
+    --input: 0 0% 95%;
+    --ring: 48 100% 62%;
+    --chart-1: 210 50% 8%;
+    --chart-2: 48 100% 62%;
+    --chart-3: 210 40% 25%;
+    --chart-4: 50 95% 65%;
+    --chart-5: 210 45% 45%;
+    --radius: 1.25rem;
+    --sidebar-background: 30 8% 98%;
+    --sidebar-foreground: 210 50% 8%;
+    --sidebar-primary: 210 50% 8%;
+    --sidebar-primary-foreground: 48 100% 62%;
+    --sidebar-accent: 48 100% 62%;
+    --sidebar-accent-foreground: 210 50% 8%;
+    --sidebar-border: 210 30% 92%;
+    --sidebar-ring: 48 100% 62%;
+  }
+  .dark {
+    --background: 210 50% 5%;
+    --foreground: 30 10% 95%;
+    --card: 210 45% 10%;
+    --card-foreground: 30 10% 95%;
+    --popover: 210 50% 5%;
+    --popover-foreground: 30 10% 95%;
+    --primary: 48 100% 62%;
+    --primary-foreground: 210 50% 8%;
+    --secondary: 210 45% 15%;
+    --secondary-foreground: 48 100% 62%;
+    --muted: 210 35% 25%;
+    --muted-foreground: 210 25% 55%;
+    --accent: 48 100% 62%;
+    --accent-foreground: 210 50% 8%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 210 45% 20%;
+    --input: 210 40% 15%;
+    --ring: 48 100% 62%;
+    --chart-1: 48 100% 62%;
+    --chart-2: 210 40% 55%;
+    --chart-3: 210 35% 60%;
+    --chart-4: 50 95% 65%;
+    --chart-5: 210 45% 70%;
+    --sidebar-background: 210 50% 5%;
+    --sidebar-foreground: 30 10% 95%;
+    --sidebar-primary: 48 100% 62%;
+    --sidebar-primary-foreground: 210 50% 8%;
+    --sidebar-accent: 210 40% 20%;
+    --sidebar-accent-foreground: 48 100% 62%;
+    --sidebar-border: 210 45% 20%;
+    --sidebar-ring: 48 100% 62%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer components {
+  .float-animation {
+    animation: float 3s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-20px);
+    }
+  }
+
+  .pulse-glow {
+    animation: pulse-glow 2s ease-in-out infinite;
+  }
+
+  @keyframes pulse-glow {
+    0%, 100% {
+      box-shadow: 0 0 20px rgba(210, 255, 200, 0.5);
+    }
+    50% {
+      box-shadow: 0 0 40px rgba(210, 255, 200, 0.8);
+    }
+  }
+}
